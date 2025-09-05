@@ -1,0 +1,64 @@
+/* .tabel is id and use display: tabel; is change the id to tabel */
+.tabel{
+    display: table;
+    /* height: 300px; */
+    width: 600px;
+   margin:100px auto;
+    /* border-collapse: collapse; */
+    
+}
+
+/* here change to tabel header */
+.header{
+    display: table-header-group;
+    background-color: orange;
+    text-align: center;
+    font-weight: 900;
+}
+
+/* here change to tabel rows */
+.row{
+    display: table-row;
+    
+}
+
+/* here change to tabel columns */
+.col{
+    display: table-cell;
+    padding: 10px;
+     border: 2px solid black;
+}
+
+/* here change to tabel footer */
+.footer{
+    display: table-footer-group;
+    background-color: greenyellow;
+}
+
+/* here change to tabel caption */
+.caption{
+    display: table-caption;
+    text-align: center;
+    font-size: 50px;
+}
+
+/* here change to tabel colgroup */
+.colgroup{
+    display: table-column-group;
+}
+
+/* here change to tabel to use colum-group */
+.tbl_col{
+    display: table-column;
+}
+
+/* here style indiual colum in column-group */
+.colum1{
+    background-color: gray;
+}
+.colum2{
+    background-color: pink;
+}
+.colum3{
+    background-color: salmon;
+}

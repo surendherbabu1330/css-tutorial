@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    background-color: gray;
+}
+h1{
+    text-align: center;
+    color: red;
+    background-color: pink;
+    padding: 3px;
+    margin-top: 0px;
+}
+img{
+height: 200px;
+width: 200px;
+}
+.images{
+    display: flex;
+    gap: 3px;
+    flex-wrap: wrap;
+}
+#image{
+    background-image: url(../images/download6.jpeg);
+    height: 500;
+    width:500px;
+    background-position: center;
+    /* object-fit: cover; */
+    border: 1px solid red;
+    padding: 5px;
+    background-repeat: no-repeat;
+    background-size: 300px 300px;
+
+}
+#bgc{
+    margin: 10px;
+ background-image: radial-gradient( red , yellow, orange);
+ color: aliceblue;
+ text-transform: uppercase;
+}
+.divit{
+    border: 1px solid transparent;
+    background:red;
+    text-align: center;
+    background-clip: content-box;
+}
+h2{
+    color: transparent;
+    font-size: 50px;
+
+}

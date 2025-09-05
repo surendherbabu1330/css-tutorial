@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+
+body{
+    font-family: "Intel One Mono", monospace;
+}
+p{
+    /* word-spacing is space of the each word */
+    word-spacing: 3px;
+    /* font style is using to style of the font */
+    font-style: italic;
+    /* font weight property is used to weight of the font its starting 100 to 900 */
+    font-weight: 100;
+    /* font variant is used to two option only one is normal and another one is small-caps */
+    font-variant: small-caps;
+    /* font-variant: normal; */
+    /* color means font color */
+    color: red;
+    /* font property means all in one first one is font-style,font-variant,font-weight,fontsize/lineheight,font-family */
+    font: italic small-caps bold 12px/20px Georgia, serif;
+}
+body{
+    background-color: greenyellow;
+
+    /* background property is used to background url is put any image  */
+    /* background: url(../—Pngtree—a\ 3d\ rendering\ of\ pink_20317137\ \(1\).png); */
+
+    /* background position is used to postion of the background */
+    background-position: left bottom;
+    background-position-x: center;
+    background-position: 200px;
+    background-position: 0 0;
+
+    /* background repeat property is used to background image repeat or not  */
+    /* background-repeat: repeat-x; */
+    /* background-repeat: repeat-y; */
+    background-repeat: no-repeat;
+
+    /* background-attachment property is used to how behave the background image 
+    default behaviour is scroll*/
+    background-attachment: fixed;
+    /* background-attachment: scroll; */
+
+    /* background-size is background image size */
+    /* background-size:contain; */
+    /* background-size:auto; */
+    background-size: 300px;
+    background-color: greenyellow;
+}
+div{
+    height: 500px;
+    width: 500px;
+    padding: 25px;
+    background-color: wheat;
+    border: 10px dashed black;
+    /* background: url(../bgc-image.jpeg); */
+    background-repeat: no-repeat;
+    background-origin:padding-box;
+    color: aliceblue;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        background: url(../bgc-image.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        color: transparent;
+
+        /* its used to put the background image in the text color or text inside ackground */
+        background-clip: text;
+        padding: 5px;
+        height: 200px;
+        width: 300px;
+        text-align: center;
+        font-size: 70px;
+
+}

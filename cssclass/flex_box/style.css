@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Intel One Mono", monospace;
+}
+.container{
+    border: 1px solid navy;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 500px;
+    /* height: 500px; */
+    padding: 10px;
+    
+}
+.flex-item{
+    display: flex;
+    /* height: 50px; */
+    /* width: 50px; */
+    padding: 10px;
+    font-size: 20px;
+    background-color: gray;
+    color: aliceblue;
+    text-align: center;
+    /* margin: 5px; */
+    /* flex-grow is flexible the content */
+    flex-grow: 1;
+    flex-wrap: wrap;
+    margin: 2px;
+}
+.item1{
+    background-color: rebeccapurple;
+    flex-grow: 3;
+    /* font-size: 40px; */
+}
+.item2{
+    background-color: olive;
+    align-self: flex-start;
+}
+.item3{
+    background-color: hotpink;
+}
+.item4{
+    background-color: khaki;
+}
+.item5{
+    background-color: saddlebrown;
+}
+.item6{
+    background-color: navy;
+}
+.item7{
+    background-color: yellow;
+}
+.item8{
+    background-color: lawngreen;
+}
+.item9{
+    background-color: seagreen;
+}
+
+/* ------------------------------------- */
+
+.container{
+    /* height: 400px; */
+
+    /* flex propery is a single dimensional */
+    display: flex;
+
+    /* flex direction direction of the content  */
+
+    /* flex-direction: column; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+
+    /* flex-wrap is what we do the overflow content
+    wrap or not  */
+
+    /* flex-wrap: nowrap; */
+    /* flex-wrap: wrap; */
+    /* flex-wrap: wrap-reverse; */
+
+    /* flex-flow is compine a flex direction and flex-wrap property */
+
+    /* flex-flow: row nowrap; */
+    /* flex-flow: column wrap; */
+
+    /* column-gap is gap of the column side */
+
+    /* column-gap: 10px; */
+
+    /* row-gap is gap of the row side */
+
+    /* row-gap: 10px; */
+
+    /* gap is gap of the column and row oth side */
+
+    /* gap:30px 10px; */
+    /* gap: 10px; */
+
+    /*  justifi content is align the content main axis(x axis) 
+    main axis is depend on the flex direction
+    flex-direction is row tyhe main axis is row<x axis)
+    flex-direction is column main axis is also column(y axis)*/
+
+    justify-content: center;
+    /* justify-content: end; */
+    /* justify-content: first baseline; */
+    /* justify-content: flex-end; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: last baseline; */
+    /* justify-content: center; */
+
+    /* align items align the content cross axis(y axis)
+    default style is stretch */
+
+    align-items: center;
+    /* align-items: flex-start; */
+    /* align-items: flex-end; */
+    /* align-items:self-start */
+
+    /* base line is used to same base of the content fonts or content */
+    /* align-items: baseline; */
+    /* align-items: last baseline; */
+    /* align-items: stretch; */
+
+    /* align-content is */
+
+    /* align-content: flex-start; */
+    align-content: center;
+min-height: 300px;
+
+}

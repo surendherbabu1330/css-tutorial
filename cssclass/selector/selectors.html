@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors</title>
+    <!-- external css -->
+    <link rel="stylesheet" href="./slectors.css">
+    <style>
+        /* this is a internal style we can use style tag and do style */
+        h1{
+            color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <!-- /* universal selector is style entier body we can use *symbol */ -->
+    <!-- element selector or type selector its directly used te tag name and style -->
+    <h1>Selectors</h1>
+    <div class="div">
+        <h4>content</h4>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero, nisi.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Error, corrupti.</p>
+    <section>
+        <!-- inline style is style attriute type inside the tag -->
+        <!-- external tag is externally used in the other file and do the edit -->
+        <!-- grouping selector it is same style in other tags we can 
+           simply group the elements example p,h2,span -->
+        <!-- descandant selector its used to exact address example( section div{} )
+            imporatant one space of the element -->
+        <!-- child selector is used to style in direct child 
+             important one is use symbol of > -->
+        <!-- adjacent sibling selector is next to the select element
+         must one is + symbol 
+         this selector work only its next to that element its not next ont its not working -->
+        <!-- general siblin selector is used to style the next all siblings
+         we can use symbol ~ must -->
+
+        <h3 style="color: red;">internal selector & external & inline</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis deleniti, cum et sed 
+            <br>necessitatibus <span>neque unde distinctio</span> in ullam totam.</p>
+    </section>
+</div>
+<!-- <h5>hello</h5> -->
+<p><span style="color: chocolate;">adjacent sibling selector</span> dolor sit amet consectetur adipisicing elit. Eaque, consequuntur!</p>
+    <section>
+        <!-- class is used name we can use more tags in one class name and edit at the same time
+         must one is we use . symbol then only we used class selector -->
+        <h3 class="classid">class and id selectors</h3>
+        <!-- id is used to specific on we can use only one tag is 
+         must one is we can use # symbol then only we able to use this selector-->
+        <p id="para" class="par">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab sit natus cumque amet 
+            voluptatibus? Adipisci beatae accusamus voluptatibus nisi voluptatem?</p>
+            <h5 class="specific">specific selector</h5>
+            <p >Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, consequatur.</p>
+    </section>
+<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corrupti, magnam?</p>
+    <section class="general">
+        <!-- specific class selector is  -->
+         <!-- its means select specific class in a specif tag -->
+        <h4 class="classi">specific selector</h4>
+        <p class="classid">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corporis saepe a accusamus sed 
+            cumque perspiciatis nesciunt officia libero repudiandae quasi?</p>
+    </section>
+    <P>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente libero soluta 
+        dolore, amet quasi nulla quos eos fugit? Placeat, excepturi!</P>
+        <h5>hi suren</h5>
+        <div>
+            <p>hello surendher babu how are you today</p>
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, eum!</p>
+        <section>
+            <h1>example</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam, iste!
+            </p>
+        </section>
+        <p>last one</p>
+</body>
+</html>

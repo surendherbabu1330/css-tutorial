@@ -1,0 +1,46 @@
+/* universal selector is style entier body we can use *symbol */
+*{
+    background-color: rgb(223, 197, 197);
+}
+/* element selector its directly used te tag name and style */
+p{
+    color: brown;
+}
+/* id selector */
+#para{
+    color: green;
+}
+/* class selector */
+.classid{
+    color: rgb(252, 0, 46);
+}
+/*  grouping selector it is same style in other tags we can  */
+           /* simply group the elements example p,h2,span  */
+
+h4,h5{
+    color: blueviolet;
+}
+         /* descandant selector its used to exact address example( section div{} )
+            imporatant one space of the element */
+section p{
+    color: blue;
+}
+ p span{
+    color: chartreuse;
+} 
+/* child selector is used to style in direct child 
+             important one is use symbol of >  */
+.div>p{
+    background-color: wheat;
+}
+ /* adjacent sibling selector is next to the select element
+         must one is + symbol 
+         this selector work only its next to that element its not next ont its not working */
+div + p{
+    color: cyan;
+}
+/* general sibling selector is used to style the next all siblings
+         we can use symbol ~ must */
+.general ~ p{
+background-color: yellow;
+}

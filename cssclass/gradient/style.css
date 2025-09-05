@@ -1,0 +1,25 @@
+.box1 {
+    height: 400px;
+    width: 500px;
+    background: linear-gradient(to left, yellow, blue, red);
+    background: linear-gradient(to top, yellow, blue, red);
+    background: linear-gradient(to left top, yellow, blue, red);
+    background: linear-gradient(to bottom right, yellow, blue, red);
+    background: linear-gradient(50deg, yellow, blue, red);
+    background: linear-gradient(-30deg, yellow, blue, red);
+
+    background: repeating-linear-gradient(red, gray 20%, pink 10%);
+    background: repeating-linear-gradient(to bottom left, red, gray 20%, pink 10%);
+
+    background: radial-gradient(circle, yellow 10%, orange 30%, gray 60%);
+    background: radial-gradient(closest-side at 70% 60%, yellow 10%, orange 50%, gray 30%);
+    background: radial-gradient(farthest-side at 70% 40%, yellow 20%, orange 50%, gray 30%);
+    background: radial-gradient(farthest-corner at 70% 40%, yellow 20%, orange 50%, gray 30%);
+    background: radial-gradient(closest-corner at 70% 40%, yellow 20%, orange 50%, gray 30%);
+                background: radial-gradient(farthest-side at 70% 40%,yellow 20%,orange 50%,gray 30%);
+                background: repeating-radial-gradient(farthest-side at 50% 50%,yellow 20%,orange 50%,gray 30%);
+
+                                background: conic-gradient(yellow 0deg,red 45deg,yellow 45deg,yellow 90deg,orange 90deg, orange 135deg,pink 135deg, pink 180deg );
+
+
+}
